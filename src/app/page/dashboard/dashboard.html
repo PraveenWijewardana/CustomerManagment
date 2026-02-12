@@ -1,0 +1,276 @@
+<section class="customer-dashboard">
+	<header class="dashboard-header">
+		<div>
+			<p class="eyebrow">Customer</p>
+			<h1>324 Customers</h1>
+		</div>
+		<div class="header-actions">
+			<button class="icon-button" aria-label="More options">
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<circle cx="5" cy="12" r="2"></circle>
+					<circle cx="12" cy="12" r="2"></circle>
+					<circle cx="19" cy="12" r="2"></circle>
+				</svg>
+			</button>
+			<button class="primary-button">
+				<span>Add customer</span>
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+				</svg>
+			</button>
+		</div>
+	</header>
+
+	<section class="toolbar">
+		<div class="search-field">
+			<svg viewBox="0 0 24 24" aria-hidden="true">
+				<path d="M21 21l-4.35-4.35m1.1-5.15a6.25 6.25 0 11-12.5 0 6.25 6.25 0 0112.5 0z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+			</svg>
+			<input type="text" placeholder="Search" />
+			<span class="shortcut">Ctrl + K</span>
+		</div>
+
+		<div class="chip-group">
+			<button class="chip">
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"></rect>
+					<path d="M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+				</svg>
+				Date Created
+			</button>
+			<button class="chip">
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M4 12h16M6.5 8h11M6.5 16h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+				</svg>
+				Organization
+			</button>
+			<button class="chip">
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M4 7h16M4 12h10M4 17h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+				</svg>
+				All Source
+			</button>
+			<button class="chip ghost">
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+				</svg>
+				Manage Column
+			</button>
+		</div>
+
+		<div class="toolbar-tabs">
+			<button class="tab active">Customer List</button>
+			<button class="tab">Organization</button>
+		</div>
+	</section>
+
+	<section class="table-card">
+		<table>
+			<thead>
+				<tr>
+					<th class="check-col"><input type="checkbox" aria-label="Select all" /></th>
+					<th>Name</th>
+					<th>Email</th>
+					<th>Phone number</th>
+					<th>Date created</th>
+					<th>Organization</th>
+					<th>Tags</th>
+					<th>Lastest update</th>
+					<th class="actions-col"></th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">SC</span>
+							<span>Santi Carlonza</span>
+						</div>
+					</td>
+					<td><a href="mailto:hello@santi.com">hello@santi.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Jan 11, 2013</td>
+					<td class="org">
+						<span class="org-dot microsoft"></span>
+						Microsoft
+					</td>
+					<td><span class="tag slow">Slow response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">FR</span>
+							<span>Fast Response</span>
+						</div>
+					</td>
+					<td><a href="mailto:guyhawkins@mail.com">guyhawkins@mail.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Apr 17, 2014</td>
+					<td class="org">
+						<span class="org-dot meta"></span>
+						Meta Platform
+					</td>
+					<td><span class="tag neutral">No response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">AM</span>
+							<span>Arlene McCoy</span>
+						</div>
+					</td>
+					<td><a href="mailto:arlenemccoy@mail.com">arlenemccoy@mail.com</a></td>
+					<td>(209) 555-0102</td>
+					<td>May 17, 2013</td>
+					<td class="org">
+						<span class="org-dot tools"></span>
+						Mac Tools
+					</td>
+					<td><span class="tag fast">Fast Response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">DR</span>
+							<span>Darlene Robertson</span>
+						</div>
+					</td>
+					<td><a href="mailto:darlene.ro@mail.com">darlene.ro@mail.com</a></td>
+					<td>(209) 515-0124</td>
+					<td>Mar 17, 2013</td>
+					<td class="org">
+						<span class="org-dot daemon"></span>
+						Daemon
+					</td>
+					<td><span class="tag neutral">No response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">JB</span>
+							<span>Jerome Bell</span>
+						</div>
+					</td>
+					<td><a href="mailto:jeromebell@mail.com">jeromebell@mail.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Mar 17, 2013</td>
+					<td class="org">
+						<span class="org-dot asus"></span>
+						Asus
+					</td>
+					<td><span class="tag slow">Slow response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">CF</span>
+							<span>Cody Fisher</span>
+						</div>
+					</td>
+					<td><a href="mailto:cody.fisher@mail.com">cody.fisher@mail.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Mar 17, 2013</td>
+					<td class="org">
+						<span class="org-dot microsoft"></span>
+						Microsoft
+					</td>
+					<td><span class="tag slow">Slow response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">CH</span>
+							<span>Courtney Henry</span>
+						</div>
+					</td>
+					<td><a href="mailto:court...henry@mail.com">court...henry@mail.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Mar 17, 2013</td>
+					<td class="org">
+						<span class="org-dot oracle"></span>
+						Oracle Corporation
+					</td>
+					<td><span class="tag fast">Fast Response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">LA</span>
+							<span>Leslie Alexander</span>
+						</div>
+					</td>
+					<td><a href="mailto:lesl...alexander@mail.com">lesl...alexander@mail.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Mar 17, 2013</td>
+					<td class="org">
+						<span class="org-dot office"></span>
+						Microsoft Office
+					</td>
+					<td><span class="tag fast">Fast Response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">RF</span>
+							<span>Robert Fox</span>
+						</div>
+					</td>
+					<td><a href="mailto:robertfox@mail.com">robertfox@mail.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Mar 17, 2013</td>
+					<td class="org">
+						<span class="org-dot apple"></span>
+						Apple
+					</td>
+					<td><span class="tag neutral">No response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+				<tr>
+					<td><input type="checkbox" /></td>
+					<td>
+						<div class="name-cell">
+							<span class="avatar">RR</span>
+							<span>Ronald Richards</span>
+						</div>
+					</td>
+					<td><a href="mailto:ronal...ards@mail.com">ronal...ards@mail.com</a></td>
+					<td>(209) 555-0104</td>
+					<td>Mar 17, 2013</td>
+					<td class="org">
+						<span class="org-dot udemy"></span>
+						Udemy
+					</td>
+					<td><span class="tag fast">Fast Response</span></td>
+					<td>5 days ago</td>
+					<td class="row-actions">...</td>
+				</tr>
+			</tbody>
+		</table>
+	</section>
+</section>

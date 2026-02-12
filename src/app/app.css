@@ -1,0 +1,26 @@
+.app-root {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	background: #f7f8fa;
+}
+
+.app-shell {
+	display: flex;
+	flex: 1 1 auto;
+	min-height: 0;
+}
+
+app-side-pannel {
+	flex: 0 0 280px;
+}
+
+app-dashboard {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.nav {
+	position: sticky;
+	top: 30px;
+}

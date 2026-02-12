@@ -1,0 +1,62 @@
+<main class="login-page">
+	<section class="login-card" aria-label="Sign in">
+		<header class="login-header">
+			<div class="brand-mark" aria-hidden="true"></div>
+			<div>
+				<p class="eyebrow">Welcome back</p>
+				<h1 class="title">Sign in to your account</h1>
+			</div>
+		</header>
+
+		<form class="login-form" novalidate>
+			<label class="field">
+				<span class="label">Email</span>
+				<input
+					type="email"
+					name="email"
+					placeholder="you@example.com"
+					autocomplete="email"
+				/>
+			</label>
+
+			<label class="field">
+				<span class="label">Password</span>
+				<div class="password-row">
+					<input
+						type="password"
+						name="password"
+						placeholder="Enter your password"
+						autocomplete="current-password"
+					/>
+					<button class="ghost-button" type="button" aria-label="Show password">
+						Show
+					</button>
+				</div>
+			</label>
+
+			<div class="form-meta">
+				<label class="checkbox">
+					<input type="checkbox" name="remember" />
+					<span>Remember me</span>
+				</label>
+				<a class="link" href="#">Forgot password?</a>
+			</div>
+
+			<button class="primary-button" type="button">Sign in</button>
+		</form>
+
+		<div class="divider">
+			<span>or continue with</span>
+		</div>
+
+		<div class="social-row">
+			<button class="secondary-button" type="button">Google</button>
+			<button class="secondary-button" type="button">GitHub</button>
+		</div>
+
+		<p class="footer-text">
+			New here?
+			<a class="link" href="#">Create an account</a>
+		</p>
+	</section>
+</main>
